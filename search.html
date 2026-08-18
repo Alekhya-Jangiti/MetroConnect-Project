@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Search Stations - Hyderabad Metro</title>
+    <link rel="stylesheet" href="search.css">
+</head>
+
+<body>
+
+<div class="outer">
+
+    <!-- ================= NAVBAR ================= -->
+
+    <div class="navbar">
+
+        <div class="logo">
+
+            <div class="logo-icon">🚇</div>
+
+            <div class="logo-text">
+                <span>HYDERABAD</span>
+                <strong>METRO</strong>
+            </div>
+
+        </div>
+
+        <nav>
+
+            <a href="index.html">Home</a>
+            <a href="journey.html">Journey</a>
+            <a href="routes.html">Routes</a>
+            <a href="stations.html">Stations</a>
+            <a href="timings.html">Timings</a>
+            <a href="fares.html">Fares</a>
+            <a href="status.html">Status</a>
+            <a href="contact.html">Contact</a>
+
+        </nav>
+
+    </div>
+
+
+    <!-- ================= SEARCH SECTION ================= -->
+
+    <section class="search-section">
+
+        <div class="search-heading">
+
+            <h1>Search Metro Stations</h1>
+
+            <p>
+                Select your starting and destination stations to view the stations between them.
+            </p>
+
+        </div>
+
+
+        <div class="search-card">
+
+            <h2>Find Stations Between</h2>
+
+            <p class="search-text">
+                Choose your journey stations and search for the route.
+            </p>
+
+
+            <!-- Hidden radio buttons -->
+
+            <input type="radio" name="route" id="miyapur-lbnagar">
+
+            <input type="radio" name="route" id="lbnagar-miyapur">
+
+            <input type="radio" name="route" id="nagole-raidurg">
+
+            <input type="radio" name="route" id="raidurg-nagole">
+
+            <input type="radio" name="route" id="jbs-mgbs">
+
+            <input type="radio" name="route" id="mgbs-jbs">
+
+
+            <!-- ================= FROM / TO ================= -->
+
+            <div class="station-selection">
+
+                <div class="station-box">
+
+                    <label>From Station</label>
+
+                    <select>
+                        <option selected disabled>Select Starting Station</option>
+                        <option>Miyapur</option>
+                        <option>JNTU College</option>
+                        <option>KPHB Colony</option>
+                        <option>Kukatpally</option>
+                        <option>Ameerpet</option>
+                        <option>MGBS</option>
+                        <option>LB Nagar</option>
+                        <option>Nagole</option>
+                        <option>Uppal</option>
+                        <option>Raidurg</option>
+                        <option>JBS Parade Ground</option>
+                    </select>
+
+                </div>
+
+
+                <div class="swap">
+                    ⇄
+                </div>
+
+
+                <div class="station-box">
+
+                    <label>To Station</label>
+
+                    <select>
+                        <option selected disabled>Select Destination Station</option>
+                        <option>Miyapur</option>
+                        <option>JNTU College</option>
+                        <option>KPHB Colony</option>
+                        <option>Kukatpally</option>
+                        <option>Ameerpet</option>
+                        <option>MGBS</option>
+                        <option>LB Nagar</option>
+                        <option>Nagole</option>
+                        <option>Uppal</option>
+                        <option>Raidurg</option>
+                        <option>JBS Parade Ground</option>
+                    </select>
+
+                </div>
+
+            </div>
+
+
+            <!-- ================= ROUTE OPTIONS ================= -->
+
+            <div class="route-options">
+
+                <label for="miyapur-lbnagar">
+                    Miyapur → LB Nagar
+                </label>
+
+                <label for="lbnagar-miyapur">
+                    LB Nagar → Miyapur
+                </label>
+
+                <label for="nagole-raidurg">
+                    Nagole → Raidurg
+                </label>
+
+                <label for="raidurg-nagole">
+                    Raidurg → Nagole
+                </label>
+
+                <label for="jbs-mgbs">
+                    JBS Parade Ground → MGBS
+                </label>
+
+                <label for="mgbs-jbs">
+                    MGBS → JBS Parade Ground
+                </label>
+
+            </div>
+
+
+            <!-- ================= SEARCH BUTTON ================= -->
+
+            <button class="search-button">
+                🔍 Search Route
+            </button>
+
+
+            <!-- ================= RESULTS ================= -->
+
+            <div class="results">
+
+
+                <!-- MIYAPUR TO LB NAGAR -->
+
+                <div class="result miyapur-result">
+
+                    <h3>Miyapur → LB Nagar</h3>
+
+                    <p class="line-name red">
+                        🔴 Red Line
+                    </p>
+
+                    <div class="station-list">
+
+                        <span>Miyapur</span>
+                        <span>JNTU College</span>
+                        <span>KPHB Colony</span>
+                        <span>Kukatpally</span>
+                        <span>Balanagar</span>
+                        <span>Moosapet</span>
+                        <span>Bharat Nagar</span>
+                        <span>Erragadda</span>
+                        <span>ESI Hospital</span>
+                        <span>S R Nagar</span>
+                        <span>Ameerpet</span>
+                        <span>Punjagutta</span>
+                        <span>Irrum Manzil</span>
+                        <span>Khairatabad</span>
+                        <span>Lakdi-ka-pul</span>
+                        <span>Assembly</span>
+                        <span>Nampally</span>
+                        <span>Gandhi Bhavan</span>
+                        <span>Osmania Medical College</span>
+                        <span>MGBS</span>
+                        <span>Malakpet</span>
+                        <span>New Market</span>
+                        <span>Musarambagh</span>
+                        <span>Dilsukhnagar</span>
+                        <span>Chaitanyapuri</span>
+                        <span>Victoria Memorial</span>
+                        <span>LB Nagar</span>
+
+                    </div>
+
+                </div>
+
+
+                <!-- LB NAGAR TO MIYAPUR -->
+
+                <div class="result lbnagar-result">
+
+                    <h3>LB Nagar → Miyapur</h3>
+
+                    <p class="line-name red">
+                        🔴 Red Line
+                    </p>
+
+                    <div class="station-list reverse">
+
+                        <span>LB Nagar</span>
+                        <span>Victoria Memorial</span>
+                        <span>Chaitanyapuri</span>
+                        <span>Dilsukhnagar</span>
+                        <span>Musarambagh</span>
+                        <span>New Market</span>
+                        <span>Malakpet</span>
+                        <span>MGBS</span>
+                        <span>Osmania Medical College</span>
+                        <span>Gandhi Bhavan</span>
+                        <span>Nampally</span>
+                        <span>Assembly</span>
+                        <span>Lakdi-ka-pul</span>
+                        <span>Khairatabad</span>
+                        <span>Irrum Manzil</span>
+                        <span>Punjagutta</span>
+                        <span>Ameerpet</span>
+                        <span>S R Nagar</span>
+                        <span>ESI Hospital</span>
+                        <span>Erragadda</span>
+                        <span>Bharat Nagar</span>
+                        <span>Moosapet</span>
+                        <span>Balanagar</span>
+                        <span>Kukatpally</span>
+                        <span>KPHB Colony</span>
+                        <span>JNTU College</span>
+                        <span>Miyapur</span>
+
+                    </div>
+
+                </div>
+
+
+                <!-- NAGOLE TO RAIDURG -->
+
+                <div class="result nagole-result">
+
+                    <h3>Nagole → Raidurg</h3>
+
+                    <p class="line-name blue">
+                        🔵 Blue Line
+                    </p>
+
+                    <div class="station-list">
+
+                        <span>Nagole</span>
+                        <span>Uppal</span>
+                        <span>Stadium</span>
+                        <span>NGRI</span>
+                        <span>Habsiguda</span>
+                        <span>Tarnaka</span>
+                        <span>Mettuguda</span>
+                        <span>Secunderabad East</span>
+                        <span>Parade Ground</span>
+                        <span>Paradise</span>
+                        <span>Rasoolpura</span>
+                        <span>Prakash Nagar</span>
+                        <span>Begumpet</span>
+                        <span>Ameerpet</span>
+                        <span>Madhura Nagar</span>
+                        <span>Yusufguda</span>
+                        <span>Jubilee Hills Road No. 5</span>
+                        <span>Jubilee Hills Check Post</span>
+                        <span>Peddamma Gudi</span>
+                        <span>Madhapur</span>
+                        <span>Durgam Cheruvu</span>
+                        <span>HITEC City</span>
+                        <span>Raidurg</span>
+
+                    </div>
+
+                </div>
+
+
+                <!-- RAIDURG TO NAGOLE -->
+
+                <div class="result raidurg-result">
+
+                    <h3>Raidurg → Nagole</h3>
+
+                    <p class="line-name blue">
+                        🔵 Blue Line
+                    </p>
+
+                    <div class="station-list reverse">
+
+                        <span>Raidurg</span>
+                        <span>HITEC City</span>
+                        <span>Durgam Cheruvu</span>
+                        <span>Madhapur</span>
+                        <span>Peddamma Gudi</span>
+                        <span>Jubilee Hills Check Post</span>
+                        <span>Jubilee Hills Road No. 5</span>
+                        <span>Yusufguda</span>
+                        <span>Madhura Nagar</span>
+                        <span>Ameerpet</span>
+                        <span>Begumpet</span>
+                        <span>Prakash Nagar</span>
+                        <span>Rasoolpura</span>
+                        <span>Paradise</span>
+                        <span>Parade Ground</span>
+                        <span>Secunderabad East</span>
+                        <span>Mettuguda</span>
+                        <span>Tarnaka</span>
+                        <span>Habsiguda</span>
+                        <span>NGRI</span>
+                        <span>Stadium</span>
+                        <span>Uppal</span>
+                        <span>Nagole</span>
+
+                    </div>
+
+                </div>
+
+
+                <!-- JBS TO MGBS -->
+
+                <div class="result jbs-result">
+
+                    <h3>JBS Parade Ground → MGBS</h3>
+
+                    <p class="line-name green">
+                        🟢 Green Line
+                    </p>
+
+                    <div class="station-list">
+
+                        <span>JBS Parade Ground</span>
+                        <span>Secunderabad West</span>
+                        <span>Gandhi Hospital</span>
+                        <span>Musheerabad</span>
+                        <span>RTC X Roads</span>
+                        <span>Chikkadpally</span>
+                        <span>Narayanguda</span>
+                        <span>Sultan Bazaar</span>
+                        <span>MGBS</span>
+
+                    </div>
+
+                </div>
+
+
+                <!-- MGBS TO JBS -->
+
+                <div class="result mgbs-result">
+
+                    <h3>MGBS → JBS Parade Ground</h3>
+
+                    <p class="line-name green">
+                        🟢 Green Line
+                    </p>
+
+                    <div class="station-list reverse">
+
+                        <span>MGBS</span>
+                        <span>Sultan Bazaar</span>
+                        <span>Narayanguda</span>
+                        <span>Chikkadpally</span>
+                        <span>RTC X Roads</span>
+                        <span>Musheerabad</span>
+                        <span>Gandhi Hospital</span>
+                        <span>Secunderabad West</span>
+                        <span>JBS Parade Ground</span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="footer">
+
+        <div class="footer-main">
+
+            <div class="footer-brand">
+
+                <div class="footer-logo">
+                    🚇
+                </div>
+
+                <div>
+                    <h3>HYDERABAD METRO</h3>
+                    <p>Faster. Smarter. Greener.</p>
+                </div>
+
+            </div>
+
+
+            <div class="footer-social">
+
+                <a href="#">in</a>
+                <a href="#">◆</a>
+                <a href="#">◎</a>
+                <a href="#">✉</a>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-line"></div>
+
+        <div class="footer-bottom">
+
+            <p>© 2026 Alekhya Jangiti</p>
+
+            <p>All Rights Reserved</p>
+
+        </div>
+
+    </footer>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plan Your Journey - Hyderabad Metro</title>
+    <link rel="stylesheet" href="journey.css">
+</head>
+<body>
+    <div class="outer">
+        <div class="navbar">
+
+            <div class="logo">
+                <div class="logo-icon">🚇</div>
+                <div class="logo-text">
+                    <span>HYDERABAD</span>
+                    <strong>METRO</strong>
+                </div>
+            </div>
+            <nav>
+                <a href="index.html" target="_blank">Home</a>
+                <a href="journey.html" class="active">Journey</a>
+                <a href="routes.html" target="_blank">Routes</a>
+                <a href="stations.html" target="_blank">Stations</a>
+                <a href="timings.html" target="_blank">Timings</a>
+                <a href="fares.html" target="_blank">Fares</a>
+                <a href="status.html" target="_blank">Status</a>
+                <a href="contact.html" target="_blank">Contact</a>
+                <a href="#" class="search">🔍︎</a>
+            </nav>
+        </div>
+
+        <div class="journey-section">
+            <div class="journey-heading">
+                <h1>Plan Your Journey</h1>
+                <p>
+                    Select a metro line and choose your starting and destination stations.
+                </p>
+            </div>
+            <div class="journey-background">
+                <div class="journey-overlay">
+                    <div class="journey-card">
+                        <h2>Metro Journey Planner</h2>
+                        <p class="planner-text">
+                            Select your metro line and stations to plan your journey.
+                        </p>
+                        <input type="radio" name="metro-line" id="red" checked>
+                        <input type="radio" name="metro-line" id="blue">
+                        <input type="radio" name="metro-line" id="green">
+
+                        <div class="line-section">
+                            <label class="line-title">
+                                Select Metro Line
+                            </label>
+                            <div class="line-selection">
+                                <label for="red" class="line-card red-card">
+                                    <span class="line-circle"></span>
+                                    <span class="line-name">
+                                        Red Line
+                                    </span>
+                                    <small>
+                                        Miyapur ↔ LB Nagar
+                                    </small>
+                                </label>
+
+                                <label for="blue" class="line-card blue-card">
+                                    <span class="line-circle"></span>
+                                    <span class="line-name">
+                                        Blue Line
+                                    </span>
+                                    <small>
+                                        Nagole ↔ Raidurg
+                                    </small>
+                                </label>
+
+                                <label for="green" class="line-card green-card">
+                                    <span class="line-circle"></span>
+                                    <span class="line-name">
+                                        Green Line
+                                    </span>
+                                    <small>
+                                        JBS Parade Ground ↔ MGBS
+                                    </small>
+                                </label>
+                            </div>
+                        </div>
+
+                        <div class="station-area">
+                            <h3>Select Stations</h3>
+                            <p>
+                                Choose your starting and destination station from the selected line.
+                            </p>
+
+                            <form
+                                class="station-section red-stations"
+                                action="plan-journey.html"
+                                method="get">
+                                <div class="station-box">
+                                    <label for="red-from">
+                                        From Station
+                                    </label>
+                                    <select
+                                        id="red-from"
+                                        name="from"
+                                        required>
+                                        <option value="" selected disabled>
+                                            Select Starting Station
+                                        </option>
+                                        <option>Miyapur</option>
+                                        <option>JNTU College</option>
+                                        <option>KPHB Colony</option>
+                                        <option>Kukatpally</option>
+                                        <option>Balanagar</option>
+                                        <option>Moosapet</option>
+                                        <option>Bharat Nagar</option>
+                                        <option>Erragadda</option>
+                                        <option>ESI Hospital</option>
+                                        <option>S R Nagar</option>
+                                        <option>Ameerpet</option>
+                                        <option>Punjagutta</option>
+                                        <option>Irrum Manzil</option>
+                                        <option>Khairatabad</option>
+                                        <option>Lakdi-ka-pul</option>
+                                        <option>Assembly</option>
+                                        <option>Nampally</option>
+                                        <option>Gandhi Bhavan</option>
+                                        <option>Osmania Medical College</option>
+                                        <option>MGBS</option>
+                                        <option>Malakpet</option>
+                                        <option>New Market</option>
+                                        <option>Musarambagh</option>
+                                        <option>Dilsukhnagar</option>
+                                        <option>Chaitanyapuri</option>
+                                        <option>Victoria Memorial</option>
+                                        <option>LB Nagar</option>
+                                    </select>
+                                </div>
+
+                                <div class="swap-arrow">
+                                    ⇄
+                                </div>
+                                <div class="station-box">
+                                    <label for="red-to">
+                                        To Station
+                                    </label>
+                                    <select
+                                        id="red-to"
+                                        name="to"
+                                        required>
+                                        <option value="" selected disabled>
+                                            Select Destination Station
+                                        </option>
+                                        <option>Miyapur</option>
+                                        <option>JNTU College</option>
+                                        <option>KPHB Colony</option>
+                                        <option>Kukatpally</option>
+                                        <option>Balanagar</option>
+                                        <option>Moosapet</option>
+                                        <option>Bharat Nagar</option>
+                                        <option>Erragadda</option>
+                                        <option>ESI Hospital</option>
+                                        <option>S R Nagar</option>
+                                        <option>Ameerpet</option>
+                                        <option>Punjagutta</option>
+                                        <option>Irrum Manzil</option>
+                                        <option>Khairatabad</option>
+                                        <option>Lakdi-ka-pul</option>
+                                        <option>Assembly</option>
+                                        <option>Nampally</option>
+                                        <option>Gandhi Bhavan</option>
+                                        <option>Osmania Medical College</option>
+                                        <option>MGBS</option>
+                                        <option>Malakpet</option>
+                                        <option>New Market</option>
+                                        <option>Musarambagh</option>
+                                        <option>Dilsukhnagar</option>
+                                        <option>Chaitanyapuri</option>
+                                        <option>Victoria Memorial</option>
+                                        <option>LB Nagar</option>
+                                    </select>
+                                </div>
+                                <button type="submit" class="plan-btn">
+                                    Plan Your Journey
+                                </button>
+                            </form>
+                            <form
+                                class="station-section blue-stations"
+                                action="plan-journey.html"
+                                method="get">
+                                <div class="station-box">
+                                    <label for="blue-from">
+                                        From Station
+                                    </label>
+                                    <select
+                                        id="blue-from"
+                                        name="from"
+                                        required>
+                                        <option value="" selected disabled>
+                                            Select Starting Station
+                                        </option>
+
+                                        <option>Nagole</option>
+                                        <option>Uppal</option>
+                                        <option>Stadium</option>
+                                        <option>NGRI</option>
+                                        <option>Habsiguda</option>
+                                        <option>Tarnaka</option>
+                                        <option>Mettuguda</option>
+                                        <option>Secunderabad East</option>
+                                        <option>Parade Ground</option>
+                                        <option>Paradise</option>
+                                        <option>Rasoolpura</option>
+                                        <option>Prakash Nagar</option>
+                                        <option>Begumpet</option>
+                                        <option>Ameerpet</option>
+                                        <option>Madhura Nagar</option>
+                                        <option>Yusufguda</option>
+                                        <option>Jubilee Hills Road No. 5</option>
+                                        <option>Jubilee Hills Check Post</option>
+                                        <option>Peddamma Gudi</option>
+                                        <option>Madhapur</option>
+                                        <option>Durgam Cheruvu</option>
+                                        <option>HITEC City</option>
+                                        <option>Raidurg</option>
+                                    </select>
+                                </div>
+
+                                <div class="swap-arrow">
+                                    ⇄
+                                </div>
+                                <div class="station-box">
+                                    <label for="blue-to">
+                                        To Station
+                                    </label>
+                                    <select
+                                        id="blue-to"
+                                        name="to"
+                                        required>
+                                        <option value="" selected disabled>
+                                            Select Destination Station
+                                        </option>
+                                        <option>Nagole</option>
+                                        <option>Uppal</option>
+                                        <option>Stadium</option>
+                                        <option>NGRI</option>
+                                        <option>Habsiguda</option>
+                                        <option>Tarnaka</option>
+                                        <option>Mettuguda</option>
+                                        <option>Secunderabad East</option>
+                                        <option>Parade Ground</option>
+                                        <option>Paradise</option>
+                                        <option>Rasoolpura</option>
+                                        <option>Prakash Nagar</option>
+                                        <option>Begumpet</option>
+                                        <option>Ameerpet</option>
+                                        <option>Madhura Nagar</option>
+                                        <option>Yusufguda</option>
+                                        <option>Jubilee Hills Road No. 5</option>
+                                        <option>Jubilee Hills Check Post</option>
+                                        <option>Peddamma Gudi</option>
+                                        <option>Madhapur</option>
+                                        <option>Durgam Cheruvu</option>
+                                        <option>HITEC City</option>
+                                        <option>Raidurg</option>
+                                    </select>
+                                </div>
+                                <button type="submit" class="plan-btn">
+                                    Plan Your Journey
+                                </button>
+                            </form>
+
+                            <form
+                                class="station-section green-stations"
+                                action="plan-journey.html"
+                                method="get">
+                                <div class="station-box">
+                                    <label for="green-from">
+                                        From Station
+                                    </label>
+                                    <select
+                                        id="green-from"
+                                        name="from"
+                                        required>
+                                        <option value="" selected disabled>
+                                            Select Starting Station
+                                        </option>
+                                        <option>JBS Parade Ground</option>
+                                        <option>Secunderabad West</option>
+                                        <option>Gandhi Hospital</option>
+                                        <option>Musheerabad</option>
+                                        <option>RTC X Roads</option>
+                                        <option>Chikkadpally</option>
+                                        <option>Narayanguda</option>
+                                        <option>Sultan Bazaar</option>
+                                        <option>MGBS</option>
+                                    </select>
+                                </div>
+                                <div class="swap-arrow">
+                                    ⇄
+                                </div>
+                                <div class="station-box">
+                                    <label for="green-to">
+                                        To Station
+                                    </label>
+                                    <select
+                                        id="green-to"
+                                        name="to"
+                                        required>
+                                        <option value="" selected disabled>
+                                            Select Destination Station
+                                        </option>
+                                        <option>JBS Parade Ground</option>
+                                        <option>Secunderabad West</option>
+                                        <option>Gandhi Hospital</option>
+                                        <option>Musheerabad</option>
+                                        <option>RTC X Roads</option>
+                                        <option>Chikkadpally</option>
+                                        <option>Narayanguda</option>
+                                        <option>Sultan Bazaar</option>
+                                        <option>MGBS</option>
+                                    </select>
+                                </div>
+
+                                <button type="submit" class="plan-btn">
+                                    Plan Your Journey
+                                </button>
+                            </form>
+                        </div>
+                        <div class="quick-routes">
+                            <h3>Quick Routes</h3>
+                            <div class="quick-route-links">
+                                <a href="routes.html">
+                                    🚇 View Metro Routes
+                                </a>
+                                <a href="stations.html">
+                                    📍 Find Metro Stations
+                                </a>
+                                <a href="fares.html">
+                                    ₹ Check Fare
+                                </a>
+                                <a href="timings.html">
+                                    ⏱ View Timings
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="journey-info">
+                            <div class="info-box">
+                                <span>🚇</span>
+                                <div>
+                                    <strong>Metro Service</strong>
+                                    <p>Frequent trains throughout the day</p>
+                                </div>
+                            </div>
+                            <div class="info-box">
+                                <span>🔄</span>
+                                <div>
+                                    <strong>Interchange</strong>
+                                    <p>Ameerpet, Parade Ground & MGBS</p>
+                                </div>
+                            </div>
+                            <div class="info-box">
+                                <span>⏱</span>
+                                <div>
+                                    <strong>Travel Time</strong>
+                                    <p>Depends on selected stations</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="journey-note">
+                <strong>Journey Information</strong>
+                <p>
+                    Select a metro line first and then choose your starting
+                    and destination stations from that corridor. Ameerpet,
+                    Parade Ground and MGBS are important interchange stations.
+                    MGBS connects the Red Line with the Green Line.
+                </p>
+            </div>
+        </div>
+
+        <footer class="footer">
+            <div class="footer-main">
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        🚇
+                    </div>
+                    <div>
+                        <h3>HYDERABAD METRO</h3>
+                        <p>Faster. Smarter. Greener.</p>
+                    </div>
+                </div>
+                <div class="footer-social">
+                    <a href="https://linkedin.com/in/alekhya-jangiti"
+                    target="_blank"
+                    title="LinkedIn">
+                        in
+                    </a>
+                    <a href="https://github.com/Alekhya-Jangiti"
+                    target="_blank"
+                    title="GitHub">
+                        ◆
+                    </a>
+                    <a href="https://www.instagram.com/?hl=en"
+                    target="_blank"
+                    title="Instagram">
+                        ◎
+                    </a>
+                    <a href="https://mail.google.com/mail/u/0/#inbox"
+                    target="_blank"
+                    title="Email">
+                        ✉
+                    </a>
+                </div>
+            </div>
+            <div class="footer-line"></div>
+            <div class="footer-bottom">
+                <p>© 2026 Alekhya Jangiti</p>
+                <p>All Rights Reserved</p>
+            </div>
+        </footer>
+    </div>
+</body>
+</html>

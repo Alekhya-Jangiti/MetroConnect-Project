@@ -1,0 +1,678 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial,Helvetica,sans-serif;
+    background-color:#ffffff;
+    color:#0b1b35;
+    padding:5px;
+}
+
+.outer{
+    width:100%;
+    background-color:#ffffff;
+    border:2px solid #d9dee8;
+    border-radius:10px;
+    overflow:hidden;
+}
+
+.navbar{
+    background-color:#062d63;
+    padding:16px;
+    display:flex;
+    flex-direction:column;
+    align-items:flex-start;
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    color:white;
+    margin-bottom:15px;
+}
+
+.logo-icon{
+    width:38px;
+    height:38px;
+    background-color:white;
+    border-radius:50%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:28px;
+}
+
+.logo-text{
+    display:flex;
+    flex-direction:column;
+    line-height:1;
+}
+
+.logo-text span{
+    font-size:12px;
+    font-weight:700;
+}
+
+.logo-text strong{
+    font-size:18px;
+    font-weight:700;
+    margin-top:4px;
+}
+
+nav{
+    width:100%;
+    display:flex;
+    flex-direction:column;
+}
+
+nav a{
+    text-decoration:none;
+    color:white;
+    font-size:15px;
+    font-weight:600;
+    padding:10px 5px;
+    border-bottom:1px solid rgba(255,255,255,0.12);
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#66baff;
+    transform:scale(1.1);
+}
+
+.search{
+    font-size:20px;
+}
+
+.recharge-section{
+    padding:25px 20px;
+    background:linear-gradient(to right,#ffffff,#fbfdff);
+}
+
+.recharge-heading h1{
+    font-size:31px;
+    font-weight:700;
+    color:#10224a;
+    margin-bottom:7px;
+}
+
+.recharge-heading p{
+    color:#4c5870;
+    font-size:15px;
+    margin-bottom:20px;
+}
+
+.fare-tabs{
+    display:flex;
+    flex-direction:column;
+    gap:9px;
+    margin-bottom:18px;
+}
+
+.tab{
+    text-decoration:none;
+    text-align:center;
+    color:#164787;
+    background-color:#f2f6fc;
+    border:1px solid #dae4f0;
+    border-radius:7px;
+    padding:10px 14px;
+    font-size:13px;
+    font-weight:600;
+    transition:0.3s;
+}
+
+.tab:hover{
+    background-color:#798fb1;
+    color:white;
+    transform:translateY(-3px);
+}
+
+.active-tab{
+    background-color:#0760db;
+    color:white;
+    border-color:#0760db;
+}
+
+.active-tab:hover{
+    background-color:#0347ac;
+    color:white;
+}
+
+.recharge-content{
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+.recharge-card,
+.recharge-info{
+    background-color:#ffffff;
+    border:1px solid #dce3ec;
+    border-radius:7px;
+    padding:18px;
+    box-shadow:0 2px 6px rgba(0,0,0,0.04);
+}
+
+.recharge-card h3,
+.recharge-info h3,
+.recharge-note h3{
+    font-size:15px;
+    font-weight:700;
+    color:#142548;
+    margin-bottom:15px;
+}
+
+.form-group{
+    margin-bottom:15px;
+}
+
+.form-group label{
+    display:block;
+    color:#26364f;
+    font-size:13px;
+    font-weight:600;
+    margin-bottom:7px;
+}
+
+.form-group input{
+    width:100%;
+    padding:11px 12px;
+    border:1px solid #d5deea;
+    border-radius:6px;
+    outline:none;
+    font-size:13px;
+    color:#39475d;
+    transition:0.3s;
+}
+
+.form-group input:focus{
+    border-color:#0760db;
+    box-shadow:0 0 0 2px rgba(7,96,219,0.1);
+}
+
+.amount-options{
+    display:flex;
+    flex-wrap:wrap;
+    gap:8px;
+}
+
+.amount-options button{
+    flex:1;
+    min-width:70px;
+    padding:10px;
+    border:1px solid #d5deea;
+    background-color:#f2f6fc;
+    color:#164787;
+    border-radius:6px;
+    font-size:13px;
+    font-weight:600;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.amount-options button:hover{
+    background-color:#0760db;
+    color:white;
+    border-color:#0760db;
+    transform:translateY(-2px);
+}
+
+.recharge-btn{
+    width:100%;
+    border:none;
+    background-color:#0760db;
+    color:white;
+    padding:12px 20px;
+    font-size:13px;
+    font-weight:700;
+    border-radius:7px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.recharge-btn:hover{
+    background-color:#0347ac;
+    transform:translateY(-2px);
+    box-shadow:0 5px 12px rgba(0,58,150,0.3);
+}
+
+.info-item{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    padding:11px 0;
+    border-bottom:1px solid #edf0f4;
+}
+
+.info-item:last-child{
+    border-bottom:none;
+}
+
+.info-icon{
+    width:38px;
+    height:38px;
+    flex-shrink:0;
+    border-radius:50%;
+    background-color:#eaf2ff;
+    color:#0760db;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:17px;
+    font-weight:700;
+    transition:0.3s;
+}
+
+.info-item:hover .info-icon{
+    background-color:#0760db;
+    color:white;
+    transform:scale(1.08);
+}
+
+.info-item strong{
+    color:#26364f;
+    font-size:13px;
+}
+
+.info-item p{
+    color:#5b6779;
+    font-size:11px;
+    margin-top:4px;
+}
+
+.recharge-note{
+    margin-top:15px;
+    background-color:#f5f8fc;
+    border:1px solid #dce5f0;
+    border-radius:7px;
+    padding:15px;
+}
+
+.recharge-note h3{
+    margin-bottom:10px;
+}
+
+.recharge-note p{
+    color:#4c5870;
+    font-size:12px;
+    margin-bottom:6px;
+}
+
+.footer{
+    background-color:#062d63;
+    color:white;
+    padding:24px 40px 18px;
+}
+
+.footer-main{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:20px;
+}
+
+.footer-brand{
+    display:flex;
+    align-items:center;
+    gap:12px;
+}
+
+.footer-logo{
+    width:42px;
+    height:42px;
+    background-color:white;
+    color:#062d63;
+    border-radius:50%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:25px;
+}
+
+.footer-brand h3{
+    font-size:15px;
+    margin-bottom:4px;
+}
+
+.footer-brand p{
+    font-size:11px;
+    color:#c8d8ed;
+}
+
+.footer-social{
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+.footer-social a{
+    width:32px;
+    height:32px;
+    border-radius:50%;
+    background-color:white;
+    color:#062d63;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-decoration:none;
+    font-size:15px;
+    font-weight:700;
+    transition:0.3s;
+}
+
+.footer-social a:hover{
+    background-color:#57baff;
+    color:white;
+    transform:translateY(-3px);
+}
+
+.footer-line{
+    width:100%;
+    height:1px;
+    background-color:rgba(255,255,255,0.2);
+    margin:18px 0 12px;
+}
+
+.footer-bottom{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    font-size:11px;
+    color:#c8d8ed;
+}
+
+@media (min-width:600px){
+    body{
+        padding:7px;
+    }
+
+    .navbar{
+        align-items:center;
+        padding:18px;
+    }
+
+    .logo{
+        margin-bottom:14px;
+    }
+
+    nav{
+        flex-direction:row;
+        justify-content:center;
+        flex-wrap:wrap;
+        gap:6px 20px;
+    }
+
+    nav a{
+        width:auto;
+        border-bottom:none;
+        padding:7px 0;
+        font-size:14px;
+    }
+
+    .recharge-section{
+        padding:30px;
+    }
+
+    .recharge-heading h1{
+        font-size:34px;
+    }
+
+    .recharge-heading p{
+        font-size:16px;
+    }
+
+    .fare-tabs{
+        flex-direction:row;
+        flex-wrap:wrap;
+    }
+
+    .tab{
+        width:auto;
+    }
+
+    .recharge-content{
+        flex-direction:row;
+    }
+
+    .recharge-card,
+    .recharge-info{
+        width:50%;
+    }
+
+    .footer{
+        padding:24px 30px 18px;
+    }
+}
+
+@media (min-width:900px){
+    body{
+        padding:8px 25px;
+    }
+
+    .outer{
+        width:100%;
+        max-width:1180px;
+        margin:auto;
+        border-radius:9px;
+        box-shadow:0 2px 6px rgba(0,0,0,0.07);
+    }
+
+    .navbar{
+        height:73px;
+        padding:0 22px;
+        flex-direction:row;
+        justify-content:space-between;
+        align-items:center;
+    }
+
+    .logo{
+        margin:0;
+    }
+
+    .logo-text span{
+        font-size:11px;
+    }
+
+    .logo-text strong{
+        font-size:17px;
+    }
+
+    nav{
+        width:auto;
+        flex-direction:row;
+        flex-wrap:nowrap;
+        align-items:center;
+        gap:23px;
+    }
+
+    nav a{
+        position:relative;
+        font-size:14px;
+        padding:26px 0;
+    }
+
+    nav .active::after{
+        content:"";
+        position:absolute;
+        left:0;
+        bottom:11px;
+        width:100%;
+        height:2px;
+        background-color:#57baff;
+    }
+
+    .recharge-section{
+        padding:30px 32px;
+    }
+
+    .recharge-heading h1{
+        font-size:30px;
+    }
+
+    .recharge-heading p{
+        font-size:14px;
+    }
+
+    .fare-tabs{
+        flex-direction:row;
+        gap:9px;
+        margin-bottom:14px;
+    }
+
+    .tab{
+        padding:9px 14px;
+        font-size:12px;
+    }
+
+    .recharge-content{
+        display:grid;
+        grid-template-columns:1.1fr 1fr;
+        gap:12px;
+    }
+
+    .recharge-card,
+    .recharge-info{
+        width:100%;
+        padding:15px;
+    }
+
+    .recharge-card h3,
+    .recharge-info h3{
+        font-size:14px;
+    }
+
+    .form-group{
+        margin-bottom:13px;
+    }
+
+    .form-group label{
+        font-size:12px;
+    }
+
+    .form-group input{
+        font-size:12px;
+        padding:10px;
+    }
+
+    .amount-options button{
+        font-size:12px;
+        padding:9px;
+    }
+
+    .recharge-btn{
+        font-size:12px;
+        padding:11px 20px;
+    }
+
+    .info-item{
+        padding:9px 0;
+    }
+
+    .info-item strong{
+        font-size:12px;
+    }
+
+    .info-item p{
+        font-size:10px;
+    }
+
+    .recharge-note{
+        margin-top:12px;
+        padding:14px;
+    }
+
+    .recharge-note p{
+        font-size:11px;
+    }
+
+    .footer{
+        padding:24px 40px 18px;
+    }
+
+    .footer-main{
+        display:flex;
+        flex-direction:row;
+        justify-content:space-between;
+        align-items:center;
+    }
+
+    .footer-social{
+        gap:10px;
+    }
+
+    .footer-bottom{
+        display:flex;
+        flex-direction:row;
+        justify-content:space-between;
+        align-items:center;
+    }
+}
+
+@media (min-width:1200px){
+    .outer{
+        max-width:1200px;
+    }
+
+    .navbar{
+        padding:0 25px;
+    }
+
+    nav{
+        gap:27px;
+    }
+
+    nav a{
+        font-size:14px;
+    }
+
+    .recharge-section{
+        padding:28px 32px 30px;
+    }
+
+    .recharge-heading h1{
+        font-size:30px;
+    }
+
+    .recharge-content{
+        grid-template-columns:1.1fr 1fr;
+        gap:12px;
+    }
+
+    .footer{
+        padding:24px 48px 18px;
+    }
+}
+
+@media (max-width:600px){
+    .footer{
+        padding:24px 20px 18px;
+    }
+
+    .footer-main{
+        flex-direction:column;
+        justify-content:center;
+        align-items:center;
+        text-align:center;
+        gap:18px;
+    }
+
+    .footer-brand{
+        justify-content:center;
+    }
+
+    .footer-social{
+        justify-content:center;
+    }
+
+    .footer-bottom{
+        flex-direction:column;
+        justify-content:center;
+        gap:5px;
+        text-align:center;
+    }
+}
